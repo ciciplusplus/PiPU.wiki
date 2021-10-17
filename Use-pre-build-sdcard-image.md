@@ -32,19 +32,23 @@ Check that http://localhost:5000 shows map correctly in your PC browser
 
 ### 3. Prepare sdcard (on your PC)
 
-Download an image from here and write it to your sdcard using Raspberry Pi Imager or Etcher
+Download an image from [here](https://drive.google.com/file/d/10T1K3DngfLaccrpSNzEJAVOtoMWZDbA9/view?usp=sharing) and write it to your sdcard using Raspberry Pi Imager or Etcher
 
 ### 4. Connect to WiFI (on your Raspberry Pi)
 
 Boot Raspberry Pi normally, with monitor and keyboard
 
+![](https://github.com/ciciplusplus/PiPU/blob/dynamic-palette/wiki/initial_boot.png)
+
 Connect to your local WiFi, network should be one shared with your PC where Mapnes server is running
 
-
+![](https://github.com/ciciplusplus/PiPU/blob/dynamic-palette/wiki/choose_wifi.png)
 
 ### 5. Configure IP of server (on your Raspberry Pi)
 
 Open terminal and type `sudo geany /etc/rc.local`
+
+![](https://github.com/ciciplusplus/PiPU/blob/dynamic-palette/wiki/edit_rclocal.png)
 
 Uncomment 3 lines near the end (remove leading '#'' on each line)
 
@@ -55,13 +59,19 @@ sudo ssh -i /home/pi/.ssh/id_rsa -f -N -L 127.0.0.1:5000:192.168.1.19:5000 pi@ra
                                                          ^  replace ^
 ```
 
+![](https://github.com/ciciplusplus/PiPU/blob/dynamic-palette/wiki/save_rclocal.png)
+
 Save the file
 
 ### 6. Choose console mode on boot (on your Raspberry Pi)
 
 In terminal, run `sudo raspi-config`
 
+![](https://github.com/ciciplusplus/PiPU/blob/dynamic-palette/wiki/raspi_config_init.png)
+
 Select System options -> Boot / Auto Login -> Console autologin
+
+![](https://github.com/ciciplusplus/PiPU/blob/dynamic-palette/wiki/raspi_config_console.png)
 
 Quit and power off your Raspberry Pi
 
