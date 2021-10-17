@@ -25,8 +25,8 @@ Also, run command below in terminal/command line and remember your IP in local n
 
 Follow instructions from Mapnes repo https://github.com/ciciplusplus/mapnes
 
-Windows: Use https://github.com/ciciplusplus/mapnes/tree/without-labels#windows
-Ubuntu: Use https://github.com/ciciplusplus/mapnes#ubuntu
+* Windows: Use https://github.com/ciciplusplus/mapnes/tree/without-labels#windows
+* Ubuntu: Use https://github.com/ciciplusplus/mapnes#ubuntu
 
 Check that http://localhost:5000 shows map correctly in your PC browser
 
